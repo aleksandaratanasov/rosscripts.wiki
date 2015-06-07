@@ -8,5 +8,6 @@ Here is a list of steps you have to follow:
 
       ```shell
       $ chmod a+x <name-of-script>
+      ```
 
 4. Add the path to the scripts to your PATH (for example in **.bashrc**). This allows you to run each script from whatever folder you are currently in (that is if you have the required permissions to do so)
