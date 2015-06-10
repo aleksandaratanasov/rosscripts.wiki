@@ -1,0 +1,8 @@
+**catkin_create_pkg_friendly** is intended a more user-friendly approach to creating ROS packages
+
+
+***
+## Features:
+The script has an extensive set of features. More are added as the development progresses:
+* Extensive semi-automatic generation of a ROS package including information such package name, package path, set of supported languages (roscpp (C++), rospy (Python) etc.), task-based dependencies, one or multiple authors and maintainers etc.
+* Automatic detection any ROS workspace in the user's **home** directory. A valid workspace is considered to be a directory that contains the **.catkin_workspace** file in its root directory and a subdirectory **src** (where the packages are created)
